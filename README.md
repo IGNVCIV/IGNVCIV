@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** If a rooster can`t fully extend its neck, it can`t crow. 🐾
+> 🇬🇧 **Curious fact:** If you keep a goldfish in the dark room, it will eventually turn white. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
