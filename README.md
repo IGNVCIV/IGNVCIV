@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** Coca-Cola contained Coca (whose active ingredient is cocaine) from 1885 to 1903. 🐾
+> 🇬🇧 **Curious fact:** Some lions mate over 50 times a day. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
