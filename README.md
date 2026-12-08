@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** The international telephone dialing code for Antarctica is 672. 🐾
+> 🇬🇧 **Curious fact:** Coca-Cola contained Coca (whose active ingredient is cocaine) from 1885 to 1903. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
