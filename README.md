@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** Rape is reported every six minutes in the U.S. 🐾
+> 🇬🇧 **Curious fact:** Bees have 5 eyes. There are 3 small eyes on the top of a bee`s head and 2 larger ones in front. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
