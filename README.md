@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** 0.3% of all road accidents in Canada involve a Moose. 🐾
+> 🇬🇧 **Curious fact:** Every time you lick a stamp, you're consuming 1/10 of a calorie. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
