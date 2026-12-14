@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** Every time you lick a stamp, you're consuming 1/10 of a calorie. 🐾
+> 🇬🇧 **Curious fact:** A shark can detect one part of blood in 100 million parts of water. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
