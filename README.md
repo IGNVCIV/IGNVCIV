@@ -12,7 +12,7 @@ Tengo un fuerte enfoque en los detalles: creo firmemente que un proyecto no solo
 
 ### 🐱 Dato del Día
 <!-- START_SECTION:fact -->
-> 🇬🇧 **Curious fact:** The cruise liner, Queen Elizabeth II, moves only six inches for each gallon of diesel that it burns. 🐾
+> 🇬🇧 **Curious fact:** Rodent's teeth never stop growing. 🐾
 >
 > 🇪🇸 **Dato curioso:** Pronto aparecerá un nuevo dato curioso. 🐾
 >
